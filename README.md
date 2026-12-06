@@ -1,13 +1,13 @@
 **Português** | [English](README.en.md)
 
 <p align="center">
-  <img src="docs/assets/cemg-speckit-preset-banner.png" alt="CEMG Spec Kit Preset — desenvolvimento orientado a especificações com rastreabilidade, testes reproduzíveis e aprovação humana" width="100%">
+  <img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/cemg-speckit-preset-banner.png" alt="CEMG Spec Kit Preset — desenvolvimento orientado a especificações com rastreabilidade, testes reproduzíveis e aprovação humana" width="100%">
 </p>
 
 <p align="center">
-  <img src="docs/assets/badge-preset.png" alt="Preset 1.0.0" height="24">
-  <img src="docs/assets/badge-spec-kit.png" alt="GitHub Spec Kit 1.1.3 ou superior" height="24">
-  <img src="docs/assets/badge-python.png" alt="Python 3.11 ou superior" height="24">
+  <img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/badge-preset.png" alt="Preset 1.0.0" height="24">
+  <img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/badge-spec-kit.png" alt="GitHub Spec Kit 1.1.3 ou superior" height="24">
+  <img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/badge-python.png" alt="Python 3.11 ou superior" height="24">
 </p>
 
 <p align="center">
@@ -293,14 +293,14 @@ Ver `policies/EXECUCAO-REPRODUZIVEL.md` e `docs/EXECUCAO.md`.
 ## Autor e contato
 
 <p align="center">
-  <img src="docs/assets/autor.png" alt="Autoria e desenvolvimento por Carlos Wagner G. Bittencourt" width="100%">
+  <img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/autor.png" alt="Autoria e desenvolvimento por Carlos Wagner G. Bittencourt" width="100%">
 </p>
 
 <p align="center">
-  <a href="mailto:wagner@cemg-tecinfo.com"><img src="docs/assets/contato-email.png" alt="Enviar e-mail para wagner@cemg-tecinfo.com" width="48%"></a>
-  <a href="https://br.linkedin.com/in/carlos-wagner-g-bittencourt-847902114"><img src="docs/assets/contato-linkedin.png" alt="Perfil de Carlos Wagner G. Bittencourt no LinkedIn" width="48%"></a>
+  <a href="mailto:wagner@cemg-tecinfo.com"><img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/contato-email.png" alt="Enviar e-mail para wagner@cemg-tecinfo.com" width="48%"></a>
+  <a href="https://br.linkedin.com/in/carlos-wagner-g-bittencourt-847902114"><img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/contato-linkedin.png" alt="Perfil de Carlos Wagner G. Bittencourt no LinkedIn" width="48%"></a>
 </p>
 
 ## Licenciamento
-- **Licença do preset (`LICENSE.txt`)**: Uso livre em projetos próprios, **proibida a distribuição ou redistribuição por terceiros** sem autorização expressa do autor. O software é disponibilizado **"COMO ESTÁ" ("AS IS")**, sem garantias de qualquer tipo, não se responsabilizando o autor por quaisquer danos decorrentes do seu uso.
+- **Licença do preset:** uso gratuito sob licença própria, com restrição de redistribuição das contribuições CEMG, conforme [LICENSE.txt](LICENSE.txt). As partes de terceiros preservam suas próprias licenças, incluindo a MIT do GitHub Spec Kit; consulte [NOTICE.md](NOTICE.md) e [LICENSE-SPEC-KIT.txt](LICENSE-SPEC-KIT.txt). As permissões previstas nos Termos do GitHub para repositórios públicos permanecem ressalvadas na licença.
 - **Componentes de terceiros (`LICENSE-SPEC-KIT.txt` e `NOTICE.md`)**: Os snapshots base em `commands/speckit.*.md` derivam do GitHub Spec Kit 1.1.3 (Copyright (c) GitHub, Inc., sob licença MIT).
