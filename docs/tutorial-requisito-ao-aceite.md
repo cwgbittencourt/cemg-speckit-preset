@@ -16,7 +16,7 @@ _Exemplo da tela de requisitos do CemgSpec._
 
 ## 1. Prepare um projeto de demonstração
 
-Use Git, Python 3, Spec Kit 1.1.3 (versão documentada nos testes do preset) e CemgSpec 1.0.0 para Windows x64. Tenha uma integração de agente ativa se quiser gerar os documentos com os comandos do Spec Kit. Abra o PowerShell em uma pasta de trabalho e execute:
+Use Git, Python 3, Spec Kit 1.1.3 (versão documentada nos testes do preset) e CemgSpec 1.1.0 para Windows x64. Tenha uma integração de agente ativa se quiser gerar os documentos com os comandos do Spec Kit. Abra o PowerShell em uma pasta de trabalho e execute:
 
 ```powershell
 git clone https://github.com/cwgbittencourt/cemg-speckit-preset.git
