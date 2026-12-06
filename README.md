@@ -1,3 +1,5 @@
+**Português** | [English](README.en.md)
+
 <p align="center">
   <img src="docs/assets/cemg-speckit-preset-banner.png" alt="CEMG Spec Kit Preset — desenvolvimento orientado a especificações com rastreabilidade, testes reproduzíveis e aprovação humana" width="100%">
 </p>

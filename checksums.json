@@ -133,6 +133,16 @@
       "sha256": "bd345f90e979d1eb32a40d4ffd4457dac03dc9ec56f9efbc0570b6742e67dcb2"
     },
     {
+      "path": "docs/tutorial-requisito-ao-aceite.en.md",
+      "bytes": 11978,
+      "sha256": "ea86202faca7e3331e6affd3a4e2c71b238cea6e3142f6040c55e0c251c45107"
+    },
+    {
+      "path": "docs/tutorial-requisito-ao-aceite.md",
+      "bytes": 12174,
+      "sha256": "b9f5a59f6fb1fe3c0f76966e8a5a8b86d01e44b68d76281881af068ed5108dd2"
+    },
+    {
       "path": "docs/VALIDACAO.json",
       "bytes": 2204,
       "sha256": "45b005f2399419943e36926d63559a75f50c6f543d384ad7fe460250e284545f"
@@ -208,9 +218,14 @@
       "sha256": "0bf3c5d4e2b604c875eaec21fbf90425b9ef03619eb039eddd8276132a4e0ea9"
     },
     {
+      "path": "README.en.md",
+      "bytes": 8667,
+      "sha256": "741c47f26be786ac2eb8bb03afe64eaf150cd1ead1acc03874742c1cc14f4050"
+    },
+    {
       "path": "README.md",
-      "bytes": 17891,
-      "sha256": "5a6b0605a2c40ca382d881476452f01af9089f55533773e5cf44fd92ad410b6d"
+      "bytes": 18278,
+      "sha256": "7b8981404f802570d184b395423d2198bb344c27a3acbaa84f6b9752b4eeed15"
     },
     {
       "path": "templates/acceptance-template.md",

@@ -1,3 +1,5 @@
+**Português** | [English](tutorial-requisito-ao-aceite.en.md)
+
 # Da especificação ao aceite com Spec Kit e CemgSpec
 
 Neste tutorial, você implementa uma regra de cadastro, registra o teste e o aceite do DEV e acompanha os vínculos no CemgSpec. O exemplo usa uma CLI Python e um banco SQLite temporário. Os dados são fictícios. Os resultados abaixo são esperados. Registre os resultados observados e a decisão humana durante a sua execução.
