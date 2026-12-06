@@ -219,13 +219,13 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 8758,
-      "sha256": "d64e8b915fc6ac76f633b90796ee1ac8db685fe28c5a36652d915f1a5bc42f03"
+      "bytes": 8868,
+      "sha256": "3236e7716b501f3049ca586c796a00dadcb4652b291eef99242ba660782f1e02"
     },
     {
       "path": "README.md",
-      "bytes": 18381,
-      "sha256": "5755bdaef318f656e407eafdb2e0f252fbed0f90fc4e0c7fcae29d701474536e"
+      "bytes": 19151,
+      "sha256": "8e824423b461dc34c6ef84cb3aab9064a5e60d0d96fb5789e7fe3867f91a666e"
     },
     {
       "path": "templates/acceptance-template.md",
