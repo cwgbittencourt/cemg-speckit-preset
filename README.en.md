@@ -1,7 +1,7 @@
 [Português](README.md) | **English**
 
 <p align="center">
-  <img src="docs/assets/cemg-speckit-preset-banner.png" alt="CEMG Spec Kit Preset" width="100%">
+  <img src="https://raw.githubusercontent.com/cwgbittencourt/cemg-speckit-preset/f095d191e8c3e48f39b5dbaad83f3ec213b0e9ec/docs/assets/cemg-speckit-preset-banner.png" alt="CEMG Spec Kit Preset" width="100%">
 </p>
 
 [Installation](#install-the-preset) · [Examples](#examples) · [Adoption guide](docs/ADOCAO.md) · [Controls](docs/CONTROLES.md) · [Validation](docs/VALIDACAO.md) · [Contact](#author-and-contact) · [License](LICENSE.txt)
@@ -134,4 +134,4 @@ Keep one active release of the preset per project. The preset ID remains the sam
 
 ## License
 
-The [preset license](LICENSE.txt) permits free use in your own projects and restricts third-party redistribution without the author's express permission. The software is provided as is. The upstream GitHub Spec Kit portions retain their [MIT terms](LICENSE-SPEC-KIT.txt) and [attribution](NOTICE.md).
+The preset is free to use under a custom license that restricts redistribution of the CEMG contributions; see [LICENSE.txt](LICENSE.txt). Third-party portions retain their own licenses, including the GitHub Spec Kit MIT license; see [NOTICE.md](NOTICE.md) and [LICENSE-SPEC-KIT.txt](LICENSE-SPEC-KIT.txt). The license preserves permissions provided by GitHub's terms for public repositories.
