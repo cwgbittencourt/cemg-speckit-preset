@@ -30,6 +30,12 @@ O **CEMG Spec Kit Preset** padroniza o desenvolvimento assistido por IA com **re
 | Implementação | Divide o trabalho em PRs verificáveis e revisa o diff com base nos requisitos. | Registra os resultados de testes e a execução pelo meio real de uso. |
 | Entrega | Organiza evidências e registros de prontidão vinculados à revisão do código. | O DEV valida em homologação, o usuário final executa o UAT e o PO participa do aceite de produção. |
 
+### Experimente em uma história de demonstração
+
+Acompanhe um cadastro do requisito ao aceite. Você vai instalar o preset, implementar uma CLI pequena, executar um teste reproduzível, registrar a decisão do DEV e conferir os vínculos no CemgSpec.
+
+[Seguir o tutorial do requisito ao aceite](docs/tutorial-requisito-ao-aceite.md)
+
 ## Vitrine do preset
 
 ### Da história de usuário ao PR
