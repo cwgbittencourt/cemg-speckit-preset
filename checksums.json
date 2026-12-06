@@ -134,13 +134,13 @@
     },
     {
       "path": "docs/tutorial-requisito-ao-aceite.en.md",
-      "bytes": 11978,
-      "sha256": "ea86202faca7e3331e6affd3a4e2c71b238cea6e3142f6040c55e0c251c45107"
+      "bytes": 12805,
+      "sha256": "e2b725fdbbfa8da496fb217e62f989bdcb40743b649afaa5fb16390675782f08"
     },
     {
       "path": "docs/tutorial-requisito-ao-aceite.md",
-      "bytes": 12174,
-      "sha256": "b9f5a59f6fb1fe3c0f76966e8a5a8b86d01e44b68d76281881af068ed5108dd2"
+      "bytes": 12991,
+      "sha256": "7efbdf1478e69e1e4c058422995bac19b1856566af25d8de4d966030d367d2d5"
     },
     {
       "path": "docs/VALIDACAO.json",

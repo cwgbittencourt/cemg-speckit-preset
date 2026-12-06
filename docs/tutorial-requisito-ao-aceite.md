@@ -4,6 +4,16 @@
 
 Neste tutorial, você implementa uma regra de cadastro, registra o teste e o aceite do DEV e acompanha os vínculos no CemgSpec. O exemplo usa uma CLI Python e um banco SQLite temporário. Os dados são fictícios. Os resultados abaixo são esperados. Registre os resultados observados e a decisão humana durante a sua execução.
 
+## Acompanhe a entrega com o CemgSpec
+
+O preset organiza os requisitos, as tarefas e os registros de validação. O **CemgSpec** complementa esse fluxo com uma visão de acompanhamento no Windows. Abra o mesmo projeto para consultar, em modo somente leitura, os vínculos entre requisitos, tarefas, evidências de teste e decisões de aceite.
+
+[Conheça o CemgSpec](https://github.com/cwgbittencourt/CemgSpec) · [Baixe a versão para Windows](https://github.com/cwgbittencourt/CemgSpec/releases/tag/v1.0.0)
+
+[![Tela de requisitos do CemgSpec, com os vínculos de rastreabilidade](https://raw.githubusercontent.com/cwgbittencourt/CemgSpec/70f7ab7fd9baef6938abd8fb07797eced3b316e9/docs/assets/screen-requisitos.png)](https://github.com/cwgbittencourt/CemgSpec)
+
+_Exemplo da tela de requisitos do CemgSpec._
+
 ## 1. Prepare um projeto de demonstração
 
 Use Git, Python 3, Spec Kit 1.1.3 (versão documentada nos testes do preset) e CemgSpec 1.0.0 para Windows x64. Tenha uma integração de agente ativa se quiser gerar os documentos com os comandos do Spec Kit. Abra o PowerShell em uma pasta de trabalho e execute:

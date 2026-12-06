@@ -4,6 +4,16 @@
 
 Implement a customer registration rule, record a test run and developer sign-off, and inspect the evidence links in CemgSpec. The example uses a Python CLI and a temporary SQLite database with fictional data. The outputs below are expected results. Record what you actually observe and the human decision you receive.
 
+## Track delivery with CemgSpec
+
+The preset organizes requirements, tasks, and validation records. **CemgSpec** complements that workflow with a Windows dashboard. Open the same project in read-only mode to follow the links between requirements, tasks, test evidence, and sign-off decisions.
+
+[Explore CemgSpec](https://github.com/cwgbittencourt/CemgSpec/blob/main/README.en.md) · [Download the Windows release](https://github.com/cwgbittencourt/CemgSpec/releases/tag/v1.0.0)
+
+[![CemgSpec requirements screen showing traceability links](https://raw.githubusercontent.com/cwgbittencourt/CemgSpec/70f7ab7fd9baef6938abd8fb07797eced3b316e9/docs/assets/screen-requisitos.png)](https://github.com/cwgbittencourt/CemgSpec/blob/main/README.en.md)
+
+_Example of the CemgSpec requirements screen. The interface shown is in Portuguese._
+
 ## 1. Set up a demo project
 
 Use Git, Python 3.11 or later, Spec Kit 1.1.3 (the version listed in the preset's validation report), and CemgSpec 1.0.0 for Windows x64. Configure an agent integration if you want to generate the documents using Spec Kit commands. Open PowerShell in a working directory and run:
