@@ -14,8 +14,8 @@
     },
     {
       "path": "commands/speckit.analyze.md",
-      "bytes": 16600,
-      "sha256": "2b6c1e8046fef18428f2d06a9cc8dd08c4a8982ae409791f76072f76d29aa5ba"
+      "bytes": 16926,
+      "sha256": "584dce3a43aaf27b6665d51537c09b192175021688be14cc2049b052a1575548"
     },
     {
       "path": "commands/speckit.checklist.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "commands/speckit.implement.md",
-      "bytes": 17743,
-      "sha256": "ad581f0734cadf409926f49378016ceb78c74c39946d08c4bfdc813077416f2f"
+      "bytes": 18362,
+      "sha256": "1b915af25b5d2a873a682d35213f9f58faa1d9a1a3d93c07ce32072b5cc50ed1"
     },
     {
       "path": "commands/speckit.plan.md",
@@ -199,8 +199,8 @@
     },
     {
       "path": "policies/PASSAGENS.md",
-      "bytes": 8770,
-      "sha256": "6f905fda1761a170c6e97e27bb5c607d4832e06846c1e4f8d8f81f6cfd562e83"
+      "bytes": 10992,
+      "sha256": "0251845920449acd95769fd59c5bf6dbb80397c3df17d49ba47ef99db9363f6f"
     },
     {
       "path": "policies/POLITICA-PRS.md",

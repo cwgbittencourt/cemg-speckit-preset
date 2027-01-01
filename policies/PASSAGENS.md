@@ -37,6 +37,54 @@ somente leitura, sem exigir que o usuário lembre de chamar analyze separadament
 Quando analyze for chamado, respeitar sua proibição de editar artefatos: apresentar
 achados e estado calculado, sem escrever um registro nem aplicar remediação.
 
+## Registro de achados após a análise
+
+Após concluir o relatório e os hooks obrigatórios de analyze, executar uma
+etapa separada de registro em `FEATURE_DIR/verification/analysis-findings.json`.
+Usar o formato abaixo, com a revisão candidata efetivamente analisada.
+Registrar todos os achados do relatório, inclusive os não impeditivos.
+
+```json
+{
+  "schema_version": 1,
+  "stage": "analysis",
+  "revision": "REVISAO_ANALISADA",
+  "state": "BLOCKED",
+  "blockers": ["C1"],
+  "findings": [
+    {
+      "id": "C1",
+      "severity": "CRITICAL",
+      "scope": "US1 / FR-001",
+      "status": "OPEN",
+      "blocking": true,
+      "evidence": "spec.md:42 exige o cenário, sem tarefa correspondente em tasks.md",
+      "expected_action": "Adicionar a tarefa e revalidar a cobertura"
+    }
+  ]
+}
+```
+
+- Usar IDs estáveis e únicos por feature, com gravidade `CRITICAL`, `HIGH`,
+  `MEDIUM` ou `LOW` e situação `OPEN` ou `RESOLVED`. O campo `scope` indica
+  a feature, história, requisito ou trecho afetado. A revisão na raiz vale
+  para todos os itens.
+- Derivar `blockers` dos IDs de achados abertos com `blocking: true`, na
+  ordem de `findings`. Achados críticos são impeditivos. Classificar os
+  demais pela condição obrigatória afetada, independentemente da gravidade.
+- Usar `BLOCKED` quando houver impedimento aberto. Usar `READY` e
+  `blockers: []` quando a análise concluída não tiver impedimentos. Registrar
+  `findings: []` quando a análise concluída não encontrar achados.
+- Renovar o registro após mudança da revisão ou dos artefatos analisados.
+  Marcar achado como resolvido somente após verificar a correção. Preservar
+  registros anteriores no histórico do projeto ou em `verification/archive/`.
+- Antes de implementar, verificar o registro e a coerência com o relatório
+  e os artefatos atuais. Registro ausente, inválido ou desatualizado mantém
+  a implementação bloqueada. O estado da análise complementa o resultado
+  estrutural do gate e as outras condições de passagem.
+- O registro é uma etapa documental. Correções em spec, plan ou tasks seguem
+  a autorização de remediação e os comandos correspondentes.
+
 ## Testes e cobertura
 
 Para cada critério, identificar cenário, entrada, estado inicial, asserção,

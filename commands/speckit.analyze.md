@@ -241,6 +241,12 @@ At end of report, output a concise Next Actions block:
 - LOW/MEDIUM labels do not waive exit conditions: proceed only if none violates a mandatory gate; report remaining nonblocking improvements
 - Provide explicit command suggestions: e.g., "Run __SPECKIT_COMMAND_SPECIFY__ with refinement", "Run __SPECKIT_COMMAND_PLAN__ to adjust architecture", "Manually edit tasks.md to add coverage for 'performance-metrics'"
 
+Após concluir a análise e verificar seus hooks, indicar a etapa separada
+**Registro de achados após a análise** de `policies/PASSAGENS.md`. No
+relatório, identificar o escopo e a evidência de cada achado, a revisão
+analisada e quais IDs são impeditivos. A execução de analyze termina sem
+escrever o registro.
+
 ### 8. Offer Remediation
 
 Ask the user: "Would you like me to suggest concrete remediation edits for the top N issues?" (Do NOT apply them automatically.)
