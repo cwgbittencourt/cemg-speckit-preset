@@ -1,11 +1,11 @@
 {
   "preset": "cemg-speckit-preset",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 167,
-      "sha256": "74a657a9e88a4f285f4d237e66209a9e6f9592499cd27a07bd84b64a72efaeea"
+      "bytes": 186,
+      "sha256": "69d4ca3fc43c54999c3b20b07d3c2bea05e0815c3855ba9cfd993bde3f1824cb"
     },
     {
       "path": ".presetignore",
@@ -15,52 +15,52 @@
     {
       "path": "commands/speckit.analyze.md",
       "bytes": 16926,
-      "sha256": "584dce3a43aaf27b6665d51537c09b192175021688be14cc2049b052a1575548"
+      "sha256": "54b4ee4b67daf6700dcceaeb7f059ee32af8ffb7f2f9eb125cbda1dad6efc13d"
     },
     {
       "path": "commands/speckit.checklist.md",
       "bytes": 26851,
-      "sha256": "89d4a575b62663476ac9b9c81b82f2cb918c81380261a4069497b5c3410c1999"
+      "sha256": "c18b47586fc1d4274bf256756acb9e0b172e26f7349399d2ea32ddfd8816377f"
     },
     {
       "path": "commands/speckit.clarify.md",
       "bytes": 23980,
-      "sha256": "f60874c3c6cdb864f8315ff5cd1c40d088c863a6eb5f9e4c90d116d401ce9045"
+      "sha256": "d5c8cb86dec4fbb9036e62e44d04138e82c602b59f60568ef3cc410014462f9e"
     },
     {
       "path": "commands/speckit.constitution.md",
       "bytes": 15131,
-      "sha256": "5aaa21012190c94438309e9d5218c5b900ae254762206b9cde2115126e6e6a5e"
+      "sha256": "1afba73481d0a36b9d955f0adc6081ca83767a45c8648b7d1e44835b4c4ab392"
     },
     {
       "path": "commands/speckit.converge.md",
       "bytes": 17607,
-      "sha256": "37faddd24b9534c54dba7f4210c14de0a5a56eed063ab91d18e047a298812c99"
+      "sha256": "1362fbf0c2530f88e5ee112858d4715f9f23f6eec546cd4f49deafde8a8c511c"
     },
     {
       "path": "commands/speckit.implement.md",
       "bytes": 18362,
-      "sha256": "1b915af25b5d2a873a682d35213f9f58faa1d9a1a3d93c07ce32072b5cc50ed1"
+      "sha256": "faf8680450d7e9196664b2d85631baa520d84712a19bb6b183d989bf95bf5f9d"
     },
     {
       "path": "commands/speckit.plan.md",
       "bytes": 12260,
-      "sha256": "b3339ef5e77af287f3e2163bcb58bbe777b911dd163b7e9256372b2b983f82e9"
+      "sha256": "778e7a34bd53919bb2abccd01b8e74440102ece6316d08c9e3b7716f1009ee9c"
     },
     {
       "path": "commands/speckit.specify.md",
       "bytes": 23174,
-      "sha256": "b59eeb0e1fa934f7f10a133a1669aee6e914fcac893d7cac18f0e857e9b42ff7"
+      "sha256": "dcb845a1edf22e528fd5c4a14421d7bf2962a9c7e94b7855d44d4d1bc9b0b1e5"
     },
     {
       "path": "commands/speckit.tasks.md",
       "bytes": 17093,
-      "sha256": "9612082fc2dfe4176194af61672aee3e0ca51c964dc3ee1c23e0a86a298c0264"
+      "sha256": "316b0a744ea317f840745309885d88c23f2814233bf2f273c82bd4a28e2e29ef"
     },
     {
       "path": "commands/speckit.taskstoissues.md",
       "bytes": 12587,
-      "sha256": "f7bf67fc99fb39d8660c3936b08838d3fa8d83c9668bed7ab70545ec56614bad"
+      "sha256": "f6de824de64a6d8d71e8db593ba1d546a7fba66ba95611ed14ef788d32c2cee1"
     },
     {
       "path": "docs/ADOCAO.md",
@@ -104,8 +104,8 @@
     },
     {
       "path": "docs/CHANGELOG.md",
-      "bytes": 1863,
-      "sha256": "75b6c8c814b7192369cd987e6093ab62f9f70d338ac97402640ca7e8dd0a47f4"
+      "bytes": 2427,
+      "sha256": "5b58fee96e83c2613f5b8b0090e4934c57521fc1872abae7421a068f81a5f4c0"
     },
     {
       "path": "docs/CHECKLIST-INSPECAO.md",
@@ -119,8 +119,8 @@
     },
     {
       "path": "docs/EXECUCAO.md",
-      "bytes": 3946,
-      "sha256": "93d721faaa9da090c157e94fee6ea3370baad6020da555c62af0247b03d4843a"
+      "bytes": 4012,
+      "sha256": "ce8b4e47639b079b0fb12e98e1e4e69e053b7c202ac6b514af230b7d75b17b04"
     },
     {
       "path": "docs/PROVENIENCIA.json",
@@ -134,8 +134,8 @@
     },
     {
       "path": "docs/tutorial-requisito-ao-aceite.en.md",
-      "bytes": 12805,
-      "sha256": "e2b725fdbbfa8da496fb217e62f989bdcb40743b649afaa5fb16390675782f08"
+      "bytes": 13026,
+      "sha256": "d0c60e40b96b0425bbbc3fcd280a350856e8c2725c07666501580c700ebfaeb9"
     },
     {
       "path": "docs/tutorial-requisito-ao-aceite.md",
@@ -154,13 +154,13 @@
     },
     {
       "path": "docs/VERSIONAMENTO.md",
-      "bytes": 2311,
-      "sha256": "e592ece2e5ee5ec06b7624697fa79ac97dcdab354482b92873029ff8a8273d09"
+      "bytes": 2352,
+      "sha256": "c4ff2bd6c4bd3e7fa3d63591167d9c213832fe4fd8a9cd43019f1c88f6b0a435"
     },
     {
       "path": "examples/quality-gates.yml",
-      "bytes": 1539,
-      "sha256": "3b89693c6da2b6a4f659a658665459299d587d40fc4f738128c429f4689b0845"
+      "bytes": 1576,
+      "sha256": "edf2ae4b355a71794090eb946f139c969080c804ff08a1a6f0823ffedec43309"
     },
     {
       "path": "examples/US1-cadastro.md",
@@ -174,18 +174,18 @@
     },
     {
       "path": "LICENSE-SPEC-KIT.txt",
-      "bytes": 1060,
-      "sha256": "2510b446bc1f0cf9702453075d20cd88631e20e5642658edb7325d9c1eb534f7"
+      "bytes": 1081,
+      "sha256": "4c316b104ef3d385024b8c1aafd000eb945de141ff64191e92ce6f14ef911fc4"
     },
     {
       "path": "LICENSE.txt",
-      "bytes": 5270,
-      "sha256": "a1f11933748e3ed5411517f2a0fa9c87cdacdefa7839064c1ca95674f988e432"
+      "bytes": 5358,
+      "sha256": "56e539f79e888a1f60125e0680676b3821b53ba4514d0c7acc371b837718d8da"
     },
     {
       "path": "NOTICE.md",
-      "bytes": 1001,
-      "sha256": "0fe3c7df4181eb3dcb91568be53ec3cc57051ba905c75e4f77245dfc326498ae"
+      "bytes": 1018,
+      "sha256": "2cd516b7c3c30f41481a1c95ca7d0f72e7dd5f433018f72233859a7c1e366184"
     },
     {
       "path": "policies/EXECUCAO-REPRODUZIVEL.md",
@@ -215,12 +215,12 @@
     {
       "path": "preset.yml",
       "bytes": 3272,
-      "sha256": "0bf3c5d4e2b604c875eaec21fbf90425b9ef03619eb039eddd8276132a4e0ea9"
+      "sha256": "008518e5cdd3d0c5fb07b6bcad6334c3f778f932a4e700603ac5253a7ce6eed8"
     },
     {
       "path": "README.en.md",
-      "bytes": 8868,
-      "sha256": "3236e7716b501f3049ca586c796a00dadcb4652b291eef99242ba660782f1e02"
+      "bytes": 9005,
+      "sha256": "992461c5ea4559388dddf02ba91b7812ba6ce856be93c465f78e2fc63c3aa0a3"
     },
     {
       "path": "README.md",
@@ -289,8 +289,8 @@
     },
     {
       "path": "templates/uat-validation-template.md",
-      "bytes": 2301,
-      "sha256": "a688bb3df90516c823a51bc74cf15d35f6024f19de75fdcc1581ea5ae90a3cf1"
+      "bytes": 2343,
+      "sha256": "884feb306f905e89aa6fb17f3dfe8c57a354ad98c5b28ef39575dbdc2432dd15"
     },
     {
       "path": "templates/validation-evidence-template.md",
@@ -299,8 +299,8 @@
     },
     {
       "path": "tests/test_gate.py",
-      "bytes": 10540,
-      "sha256": "65e6339851c5f5d2390aeb085cb3941dd99ba2aee80e76546f167553663ca9af"
+      "bytes": 10749,
+      "sha256": "e0eff8ac504affc688eb4fc9ee7571a00983aa39a0f98152090f6c45f6df6e58"
     },
     {
       "path": "tools/check_gate.py",
@@ -309,13 +309,13 @@
     },
     {
       "path": "tools/record_test.py",
-      "bytes": 2548,
-      "sha256": "1efaa18932241ad4626b91748a659727b28ab03545e06ce2024e56249258fa94"
+      "bytes": 2600,
+      "sha256": "e6ba9c2d296ec145c26614e142ade8c96cc161853319542a2da350f855908f5e"
     },
     {
       "path": "tools/verify_package.py",
-      "bytes": 3728,
-      "sha256": "b14953ba4b7901755b9bdc1c5698a0a9cb23a80c4a56f4f42c221df10ea28f8f"
+      "bytes": 3819,
+      "sha256": "6b007962193eca0e53162c83c16e034bb38334323689faef496e5af65eb189e4"
     }
   ]
 }

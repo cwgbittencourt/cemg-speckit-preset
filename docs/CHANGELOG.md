@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.0]
+
+- O analyze continua em modo somente leitura. Uma etapa posterior registra os achados em `verification/analysis-findings.json`, com revisão, gravidade, situação, evidência e ação esperada.
+- Implementação exige o registro da revisão atual, inclusive quando a análise não encontra achados. Impedimentos em aberto bloqueiam a passagem.
+- Ao atualizar projetos existentes, repita a análise da revisão candidata e registre os achados antes de iniciar a implementação. O CemgSpec 1.2.0 exibe os registros no painel.
+
+
 ## [1.0.0] — 2026-11-23
 
 Release inicial do preset **`cemg-speckit-preset`** para Spec Kit (`>=1.1.3`), compatível e validado com **Codex**, **GitHub Copilot**, **Antigravity**, **Claude Code** e **Kiro CLI**.

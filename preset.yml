@@ -2,7 +2,7 @@ schema_version: '1.0'
 preset:
   id: cemg-speckit-preset
   name: CEMG Spec Kit Preset
-  version: 1.0.0
+  version: 2.0.0
   description: Padrão CEMG de testes pela IA, revisão com evidências, PRs verificáveis
     e aceite funcional pelo DEV.
   author: Carlos Wagner G. Bittencourt

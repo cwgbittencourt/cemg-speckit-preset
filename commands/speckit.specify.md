@@ -12,7 +12,7 @@ handoffs:
 
 ## Contrato CEMG obrigatório
 
-Este comando usa o preset cemg-speckit-preset 1.0.0 e mantém o fluxo oficial abaixo.
+Este comando usa o preset cemg-speckit-preset 2.0.0 e mantém o fluxo oficial abaixo.
 Antes de trabalhar, ler os arquivos reais instalados no projeto:
 - `.specify/presets/cemg-speckit-preset/policies/QUALIDADE.md`
 - `.specify/presets/cemg-speckit-preset/policies/POLITICA-PRS.md`
